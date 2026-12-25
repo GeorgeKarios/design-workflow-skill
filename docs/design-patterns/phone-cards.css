@@ -1,0 +1,27 @@
+/* MIT. Exact geometry and motion values extracted from the original page styles. */
+.pj-grid { --out: cubic-bezier(.16, 1, .3, 1); --shut: clamp(300px, calc(100svh - 272px), 392px); }
+.pj-stage { position: relative; height: var(--shut); overflow: hidden; }
+.pj-stage-efood { background: #2b2620; }
+.pj-stage-routetrip { background: #133a55; }
+.pj-ground { display: block; width: 100%; height: 100%; object-fit: cover; filter: brightness(.62); }
+.pj-phones { --phone: 206px; --top: 26px; --drop: 48px; --apart: 122px; position: absolute; inset: 0; overflow: hidden; isolation: isolate; }
+.pj-stage-routetrip .pj-phones { --top: 58px; --drop: 60px; }
+.pj-phone { position: absolute; z-index: 1; top: var(--top); left: calc(50% - var(--phone) / 2); width: var(--phone); overflow: hidden; border: 5px solid #0c0c0e; border-radius: 32px; background: #0c0c0e; box-shadow: 0 0 0 1px rgb(255 255 255 / .22), 0 14px 34px rgb(0 0 0 / .45); }
+.pj-phone img { display: block; width: 100%; height: auto; border-radius: 27px; }
+.pj-phone:nth-child(odd) { z-index: 0; top: calc(var(--top) + var(--drop)); left: calc(50% - var(--phone) * .417 - var(--apart)); width: calc(var(--phone) * .834); }
+.pj-phone:nth-child(3) { left: calc(50% - var(--phone) * .417 + var(--apart)); }
+@media (prefers-reduced-motion: no-preference) {
+  .pj-grid:not(.is-still) .pj-phone { animation: pj-rise .65s var(--out) calc(var(--after-loader, 0s) * 1.35 + var(--late, 0s)) backwards; }
+  .pj-grid:not(.is-still) .pj-phone:nth-child(odd) { --late: 90ms; }
+  .pj-grid .is-reached { --after-loader: 0s; }
+  .pj-grid .is-waiting .pj-phone { animation: none; opacity: 0; }
+}
+@keyframes pj-rise { from { opacity: 0; transform: translateY(150px); } 40% { opacity: 1; } }
+@media (min-width: 860px) {
+  .pj-grid { --shut: clamp(400px, calc(100svh - 300px), 560px); }
+  .pj-phones { --phone: 290px; --top: 36px; --drop: 68px; --apart: 186px; }
+  .pj-stage-routetrip .pj-phones { --top: 92px; --drop: 84px; }
+  .pj-phone { border-width: 7px; border-radius: 44px; }
+  .pj-phone img { border-radius: 37px; }
+}
+@media (max-height: 560px) { .pj-grid { --shut: 180px; } }
