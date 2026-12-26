@@ -5402,14 +5402,6 @@
   {
     "skill": "ux-audit",
     "file": "SKILL.md",
-    "path": "UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "SKILL.md",
     "path": "references/benchmark-apps.md",
     "kind": "inline",
     "status": "exists",
@@ -5930,22 +5922,6 @@
   {
     "skill": "ux-audit",
     "file": "references/app-types.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/app-types.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/app-types.md",
     "path": "app-mechanics.md",
     "kind": "inline",
     "status": "exists",
@@ -5994,22 +5970,6 @@
   {
     "skill": "ux-audit",
     "file": "references/classifieds.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/classifieds.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/classifieds.md",
     "path": "reward.md",
     "kind": "inline",
     "status": "exists",
@@ -6020,22 +5980,6 @@
     "file": "references/classifieds.md",
     "path": "black-ux.md",
     "kind": "inline",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/marketplace.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/marketplace.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
   },
@@ -6082,22 +6026,6 @@
   {
     "skill": "ux-audit",
     "file": "references/black-ux.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/black-ux.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/black-ux.md",
     "path": "reward.md",
     "kind": "inline",
     "status": "exists",
@@ -6132,22 +6060,6 @@
     "file": "references/black-ux.md",
     "path": "reward.md",
     "kind": "inline",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/app-mechanics.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/app-mechanics.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
   },
@@ -6578,22 +6490,6 @@
   {
     "skill": "ux-audit",
     "file": "references/benchmark-apps.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/benchmark-apps.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/benchmark-apps.md",
     "path": "reward.md",
     "kind": "inline",
     "status": "exists",
@@ -6738,22 +6634,6 @@
   {
     "skill": "ux-audit",
     "file": "references/reward.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/reward.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "references/reward.md",
     "path": "classifieds.md",
     "kind": "inline",
     "status": "exists",
@@ -6860,22 +6740,6 @@
     "file": "agents/visual-craft.md",
     "path": "scripts/extract-design.js",
     "kind": "inline",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "agents/experience-director.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
-    "status": "exists",
-    "resolution": "relative or skill-root file exists"
-  },
-  {
-    "skill": "ux-audit",
-    "file": "agents/experience-director.md",
-    "path": "../UNAVAILABLE-RESEARCH.md",
-    "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
   },
@@ -7694,5 +7558,85 @@
     "kind": "inline",
     "status": "consumer-project-or-generated",
     "resolution": "Contextual project/configuration/output/template path, not a file supplied by the skill."
+  },
+  {
+    "skill": "ux-audit",
+    "file": "SKILL.md",
+    "path": "research/",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "SKILL.md",
+    "path": "research/teardowns/",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/teardowns/"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "references/benchmark-apps.md",
+    "path": "research/teardowns/",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/teardowns/"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "references/reward.md",
+    "path": "research/dopamine/",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/dopamine/"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "references/black-ux.md",
+    "path": "research/dopamine/",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/dopamine/"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "references/marketplace.md",
+    "path": "research/teardowns/service-marketplace-clients.md",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/teardowns/service-marketplace-clients.md"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "references/app-types.md",
+    "path": "research/teardowns/",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/teardowns/"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "references/app-mechanics.md",
+    "path": "research/teardowns/",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/teardowns/"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "references/classifieds.md",
+    "path": "research/teardowns/classifieds-buyers.md",
+    "kind": "inline",
+    "status": "exists",
+    "resolution": "research/teardowns/classifieds-buyers.md"
+  },
+  {
+    "skill": "ux-audit",
+    "file": "agents/experience-director.md",
+    "path": "research/teardowns/*.md",
+    "kind": "inline",
+    "status": "shorthand",
+    "resolution": "Shorthand for files under research/ in this skill."
   }
 ]

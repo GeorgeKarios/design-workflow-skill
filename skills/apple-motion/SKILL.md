@@ -1,8 +1,6 @@
 ---
-name: |-
-  apple-motion
-description: |-
-  Web and React Native motion and animation toolkit in eight guides: Apple-style fluid physical motion (springs, gestures, sheets, materials, typography), building an animation from scratch, Expo/React Native animation, fixing janky or dropped-frame animations, naming a motion effect from a vague description, finding places that should animate, auditing a codebase's motion into a prioritized plan, and reviewing animation code. Use for anything about animations, transitions, easing, springs, gestures, micro-interactions, haptics, reduced-motion, animation performance or motion design. Open the matching guide under guides/ and follow it.
+name: apple-motion
+description: "Web and React Native motion and animation toolkit in eight guides: Apple-style fluid physical motion (springs, gestures, sheets, materials, typography), building an animation from scratch, Expo/React Native animation, fixing janky or dropped-frame animations, naming a motion effect from a vague description, finding places that should animate, auditing a codebase's motion into a prioritized plan, and reviewing animation code. Use for anything about animations, transitions, easing, springs, gestures, micro-interactions, haptics, reduced-motion, animation performance or motion design. Open the matching guide under guides/ and follow it."
 ---
 
 # Apple motion toolkit
@@ -10,7 +8,7 @@ description: |-
 Eight guides by Emil Kowalski (MIT, see LICENSE) bundled as one skill. Pick the guide that matches the request, open its `GUIDE.md`, and follow it. Each guide pulls in its own extra files (`RECIPES.md`, `AUDIT.md`, `STANDARDS.md`, `PLAN-TEMPLATE.md`) from the same folder.
 
 | The request is about... | Open |
-| --- | --- |
+|---|---|
 | Apple-style fluid motion on the web: springs, drag/swipe/sheet gestures, momentum, interruptible transitions, translucent materials, typography, reduced motion | `guides/apple-motion/GUIDE.md` |
 | Building a web animation or transition from scratch (whether, why, which properties, curve, duration, interruption, exit) | `guides/animate/GUIDE.md` (ready-made recipes in `RECIPES.md`) |
 | Animating in React Native / Expo: Reanimated, gestures, sheets, screen transitions, haptics | `guides/animate-expo/GUIDE.md` (recipes in `RECIPES.md`) |

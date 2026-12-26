@@ -53,7 +53,7 @@ to choose (`references/black-ux.md`).
 | `scripts/render-mockup.mjs` | Renders a mock-up; checks errors, broken images, contrast, feature parity and identity (foreign fonts or colours, logo) |
 | `agents/_contract-native.md` · `scripts/native-ios.mjs` · `scripts/native-android.mjs` · `scripts/capture-video-motion.mjs` | Native and real-device work: iOS simulator / Android emulator per agent (open, tap, record with marks, accessibility tree, font scale, reduced motion, dark, jank) and motion analysis of **any** screen recording, including the owner's real phone |
 
-Source research is **unavailable** in this distribution. See [research availability](UNAVAILABLE-RESEARCH.md). Do not try to open the original research paths or present their claims as independently verified.
+Source research: `research/` (teardowns of ~25 apps in `research/teardowns/`).
 
 ## Pick the mode
 

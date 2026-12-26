@@ -9,6 +9,9 @@ template.
 
 ## Install
 
+These commands install the original skill from its author's repository, which has its own contents.
+To use the copy in this repository, follow the [main README](https://github.com/GeorgeKarios/design-workflow-skill#install).
+
 ### With the skills CLI
 
 ```bash
@@ -146,8 +149,7 @@ and the Sponsor button at the top of the repository leads to the same page.
 
 ## Origin and license
 
-The guideline text belongs to Apple Inc. and is reproduced from the public
-[Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
-for AI-assisted design review, with a source link at the top of every file. This project is not
-affiliated with or endorsed by Apple. The skill, the curated guide, and the script are provided
-as they are; use them at your own discretion.
+The guidelines belong to Apple Inc. This distribution doesn't include their text. It links to the
+public [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/)
+and cites the page and heading for each rule. This project is not affiliated with or endorsed by
+Apple. The skill and the script are provided as they are; use them at your own discretion.

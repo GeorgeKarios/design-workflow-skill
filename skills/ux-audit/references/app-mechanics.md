@@ -1,5 +1,3 @@
-> Source-research note: the original research corpus is unavailable. See [research availability](../UNAVAILABLE-RESEARCH.md); use independently checked sources for evidence claims.
-
 # App mechanics: what to borrow from the most-used apps, and how to make it yours
 
 Load for the experience-director's **Borrow & adapt** step, and whenever the owner names
@@ -8,7 +6,7 @@ spec; this file is for **ideation**: which signature mechanics of widely used ap
 product can adapt, remix or reinvent, and how to translate each one so it fits. Never
 answer "no streaks" and stop: name the mechanic, why it works, and the version that fits.
 
-**Sources.** The teardowns in **unavailable source research** (see [research availability](../UNAVAILABLE-RESEARCH.md)): **HW** habit-wellness · **GR**
+**Sources.** The teardowns in `research/teardowns/`: **HW** habit-wellness · **GR**
 games-reward · **SF** social-feed · **FT** fintech · **PC** platform-craft · **FO**
 food-ordering. Tags as there: **[S]** company-stated, **[O]** observed, **[H]**
 practitioner claim. "—" means no published effect; the mechanism is the argument. Specs

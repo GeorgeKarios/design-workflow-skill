@@ -1,9 +1,7 @@
-> Source-research note: the original research corpus is unavailable. See [research availability](../UNAVAILABLE-RESEARCH.md); use independently checked sources for evidence claims.
-
 # Benchmark apps: how the most-used apps make moments feel, and how to transplant it
 
 Load for every Team audit; the `experience-director` lives in this file. It is distilled
-from six teardowns in **unavailable source research** (see [research availability](../UNAVAILABLE-RESEARCH.md)) (habit-wellness, games-reward, social-feed,
+from six teardowns in `research/teardowns/` (habit-wellness, games-reward, social-feed,
 fintech, platform-craft, food-ordering), which hold the sources and full detail.
 
 **How to read the specs.** Almost no company publishes its animation timings.

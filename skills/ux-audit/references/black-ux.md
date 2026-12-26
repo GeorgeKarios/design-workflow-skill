@@ -1,13 +1,11 @@
-> Source-research note: the original research corpus is unavailable. See [research availability](../UNAVAILABLE-RESEARCH.md); use independently checked sources for evidence claims.
-
 # Black UX: the persuasion top apps use, explained so the owner can choose
 
 Some of the strongest retention mechanics in the best apps lean on loss aversion, guilt,
 social pressure or chance. Many designers and regulators call them "black" or "dark" UX.
 They often work. This file lets the audit **name them, say honestly why they are contested,
 and recommend them only where they also serve the user's own goal**, so the owner decides
-with full information. Evidence: **unavailable source research** (see [research availability](../UNAVAILABLE-RESEARCH.md)) (**apps-in-practice.md — unavailable**,
-**casino-psychology.md — unavailable**, **ethics-regulation.md — unavailable**, **neuroscience.md — unavailable**). Tags as in `reward.md`.
+with full information. Evidence: `research/dopamine/` (`apps-in-practice.md`,
+`casino-psychology.md`, `ethics-regulation.md`, `neuroscience.md`). Tags as in `reward.md`.
 
 ## 1. What makes a technique "black"
 

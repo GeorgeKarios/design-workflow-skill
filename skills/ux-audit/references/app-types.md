@@ -1,5 +1,3 @@
-> Source-research note: the original research corpus is unavailable. See [research availability](../UNAVAILABLE-RESEARCH.md); use independently checked sources for evidence claims.
-
 # App types: classify, compare with the category, borrow across categories
 
 Two different jobs, both required in every audit:
@@ -29,7 +27,7 @@ row. Say the classification and its reasons in the verdict.
 ## 2. App types: what to recognise, who leads, which moments decide it
 
 Leaders are the names users compare with (brand recognition, not a claim about any specific feature;
-verify any feature you cite on the live app or in **unavailable source research** (see [research availability](../UNAVAILABLE-RESEARCH.md))). "Teardown" = sourced
+verify any feature you cite on the live app or in `research/teardowns/`). "Teardown" = sourced
 research exists in this skill.
 
 | Type | Recognise by | Category leaders | Moments that decide it | Teardown |

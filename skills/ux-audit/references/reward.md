@@ -1,12 +1,10 @@
-> Source-research note: the original research corpus is unavailable. See [research availability](../UNAVAILABLE-RESEARCH.md); use independently checked sources for evidence claims.
-
 # Reward layer: small wins that feel good, honestly (the "dopamine pass")
 
 How Duolingo, Revolut, Apple and the best games make each action pay back, what the
 evidence says about why it works, and where it turns into manipulation. Used by
 `experience-director` step 2c and by `mockup-maker`. Sources and full evidence:
-**unavailable source research** (see [research availability](../UNAVAILABLE-RESEARCH.md)) (**neuroscience.md — unavailable**, **apps-in-practice.md — unavailable**, **sensory-feedback.md — unavailable**,
-**casino-psychology.md — unavailable**, **ethics-regulation.md — unavailable**).
+`research/dopamine/` (`neuroscience.md`, `apps-in-practice.md`, `sensory-feedback.md`,
+`casino-psychology.md`, `ethics-regulation.md`).
 
 Tags: **[PR]** peer-reviewed · **[S]** platform or company-stated · **[O]** observed ·
 **[REG]** law or regulator · **[BK]** academic book · **[H]** heuristic or our starting value. Company results are

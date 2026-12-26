@@ -1,5 +1,3 @@
-> Source-research note: the original research corpus is unavailable. See [research availability](../UNAVAILABLE-RESEARCH.md); use independently checked sources for evidence claims.
-
 # Classifieds: auditing buyers, private sellers and businesses
 
 For general and vertical classifieds (goods, cars, property, jobs, services): Leboncoin, OLX,
@@ -7,8 +5,8 @@ Kleinanzeigen, Gumtree, Craigslist, Facebook Marketplace, Vinted; Rightmove, Zoo
 Zillow; AutoScout24, mobile.de, Auto Trader UK; Indeed, StepStone, LinkedIn Jobs; local leaders
 such as Bazaraki. Classifieds are two-sided **plus** a business tier (dealers, agents, developers,
 employers), so run the Phase 0 two-sided rule with three sides. Evidence and sources:
-**unavailable source research** (see [research availability](../UNAVAILABLE-RESEARCH.md)), **the sellers research — unavailable**, **the trust research — unavailable** (and
-**service-marketplace-trust.md — unavailable** for review, ranking and DSA basics). Tags as in `reward.md`.
+`research/teardowns/classifieds-buyers.md`, `…-sellers.md`, `…-trust.md` (and
+`service-marketplace-trust.md` for review, ranking and DSA basics). Tags as in `reward.md`.
 
 ## 1. What decides a classifieds site (facts the rules rest on)
 

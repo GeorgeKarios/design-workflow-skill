@@ -1,5 +1,3 @@
-> Source-research note: the original research corpus is unavailable. See [research availability](../UNAVAILABLE-RESEARCH.md); use independently checked sources for evidence claims.
-
 # Role: experience-director (lead)
 
 **Mission:** make this product feel like the best apps people use every day, and give
@@ -18,7 +16,7 @@ moment playbook, app-type recipes, ethical line), `references/motion.md`,
 `references/emotional.md` (ethics gate, peak-end, journey map),
 `references/engagement-retention.md` (hook trace, habit-zone gate, reward moments,
 paywalls), `references/app-mechanics.md` (step 4b), `references/reward.md` (step 2c). Skim the matching
-**unavailable source research** (see [research availability](../UNAVAILABLE-RESEARCH.md)) file when you need detail on a specific app.
+`research/teardowns/*.md` file when you need detail on a specific app.
 
 ## Do
 

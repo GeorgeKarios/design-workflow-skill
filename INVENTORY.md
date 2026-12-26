@@ -6,7 +6,7 @@ Prepared for `GeorgeKarios/design-workflow-skill`. The root MIT licence covers G
 
 - The main `design-workflow-karios-skill` was found only in the supplied skill-library copy, last edited 23 December 2026 at 15:47:25 UTC. No second tracked version was found in the two source repositories or searched installed-skill locations. George authorized its publication under MIT, copyright George Karios. Its private links have been replaced with repository-relative paths.
 - Apple Motion has equivalent substantive content in the skill-library and site copies. Differences are YAML formatting, transport metadata and Markdown table spacing. The library copy was selected; its page edit timestamp is 12 December 2026, later than the site file’s 3 November timestamp. Import timestamps are not proof of a substantive revision.
-- UX Audit’s library page has a later import/edit timestamp than the site copy. Differences found in the entrypoint are transport frontmatter, line wrapping, HTML paragraph/line breaks, escapes and table separators. The requested site folder is retained with its complete 42-file structure.
+- UX Audit’s library page has a later import/edit timestamp than the site copy. Differences found in the entrypoint are transport frontmatter, line wrapping, HTML paragraph/line breaks, escapes and table separators. The site folder's 42 files are retained, and the author's `research/` folder (22 files) is added from the [official repository](https://github.com/ioannis100/ux-audit) at `ba150db`. Upstream it sits beside the skill folder; here it is inside, so `../research/` in SKILL.md reads `research/`. That is the only change to UX Audit.
 - The site source was inspected at `6b2c182`; the RouteTrip source at `acc074c3`. Source repositories, installed skills and skill-library pages were read only. No source Git history was copied.
 
 ## Skills, authors and licences
@@ -20,33 +20,17 @@ Prepared for `GeorgeKarios/design-workflow-skill`. The root MIT licence covers G
 | [unslop-design](skills/unslop-design/SKILL.md) | 215 | Marcos Novo | MIT | [Official source](https://github.com/marcosnovo/unslop-design) |
 | [apple-look](skills/apple-look/SKILL.md) | 8 | Peilin Wu (dickwu) | MIT for original wrapper and code; Apple HIG not licensed by wrapper | [Official source](https://github.com/dickwu/apple-design-skill) |
 | [apple-motion](skills/apple-motion/SKILL.md) | 15 | Emil Kowalski | MIT | [Official source](https://github.com/emilkowalski/skills) |
-| [ux-audit](skills/ux-audit/SKILL.md) | 43 | ioannis100 | MIT | [Official source](https://github.com/ioannis100/ux-audit/tree/main/ux-audit) |
+| [ux-audit](skills/ux-audit/SKILL.md) | 64 | ioannis100 | MIT | [Official source](https://github.com/ioannis100/ux-audit/tree/main/ux-audit) |
 
 The copied sources are the owner’s skill-library exports for Brainstorming, Frontend Design, Impeccable, Unslop and Apple Motion, and the site’s `.claude/skills/apple-look` and `.claude/skills/ux-audit` folders. Private library URLs and transport identifiers are excluded. Official notices supplement the exports where their archive omitted the licence. Impeccable retains its upstream NOTICE and the MIT notice for the derived platform references.
 
 ## George Karios’s MIT material
 
-The root [LICENSE](LICENSE), Copyright (c) 2026 George Karios, covers only his own work in `skills/design-workflow-karios-skill/` and `docs/design-patterns/`, together with original collection documentation (`README.md`, `INVENTORY.md`, `FILE-REFERENCES.json`, and `examples/README.md`). All other skill folders retain their original licences and notices. No copied Apple guideline text is included or covered by George’s licence.
+The root [LICENSE](LICENSE), Copyright (c) 2026 George Karios, covers only his own work in `skills/design-workflow-karios-skill/` and `docs/design-patterns/`, together with original collection documentation (`README.md`, `AGENTS.md`, `INVENTORY.md`, `FILE-REFERENCES.json`, `docs/`, `scripts/` and `examples/`). All other skill folders retain their original licences and notices. No copied Apple guideline text is included or covered by George’s licence.
 
-The main skill has one entrypoint and no attached supporting files. Its seven dependency links and slide-up link resolve inside this repository. The slide-up pattern contains the original saved values, extracted CSS, standalone observer logic, an inert HTML template without screenshots, and four tests. It was adapted from the referenced site markup, CSS, project/arrival controllers and tests, without importing unrelated app code or personal assets.
+The main skill has one entrypoint and no attached supporting files. Its seven skill links resolve when the skills sit side by side; the inventory and slide-up links are full GitHub addresses, so they also work after an install. The slide-up pattern contains the original saved values, extracted CSS, standalone observer logic, an inert HTML template without screenshots, and four tests. It was adapted from the referenced site markup, CSS, project/arrival controllers and tests, without importing unrelated app code or personal assets.
 
-## Missing source files and runtime prerequisites
-
-UX Audit points to a source research directory that is absent from both inspected source trees and its skill-library attachment list. The following named research files are unavailable. Four names are expanded from the source’s `…-sellers`, `…-providers` and `…-trust` shorthand. No research text was invented or substituted. All operational references inside UX Audit now mark the corpus unavailable and link to [its availability note](skills/ux-audit/UNAVAILABLE-RESEARCH.md). The names below are an omission catalogue, not links to usable files.
-
-- `research/dopamine/neuroscience.md`
-- `research/dopamine/apps-in-practice.md`
-- `research/dopamine/sensory-feedback.md`
-- `research/dopamine/casino-psychology.md`
-- `research/dopamine/ethics-regulation.md`
-- `research/teardowns/classifieds-buyers.md`
-- `research/teardowns/classifieds-sellers.md`
-- `research/teardowns/classifieds-trust.md`
-- `research/teardowns/service-marketplace-clients.md`
-- `research/teardowns/service-marketplace-providers.md`
-- `research/teardowns/service-marketplace-trust.md`
-
-The broader `../research/` and `research/teardowns/` corpus is also unavailable. The included UX Audit references remain usable, but evidence claims requiring the absent corpus need independent verification. The eleven missing files are marked unavailable within the skill.
+## Runtime prerequisites
 
 Impeccable’s launchers refer to platform-specific engine binaries obtained from its official release service at runtime. The supplied scripts, version and checksum manifest are included. Those downloaded runtime binaries are not supplied skill files and were not fetched or run. Project files such as PRODUCT.md, DESIGN.md, application code, generated audit reports and mockups are expected in the consuming project. They are not missing distribution assets. [FILE-REFERENCES.json](FILE-REFERENCES.json) records every Markdown-link and inline file candidate checked, with resolution classifications.
 
@@ -57,14 +41,11 @@ Impeccable’s launchers refer to platform-specific engine binaries obtained fro
 - Added Impeccable’s official NOTICE and its derived-work licence notices.
 - Apple Look is a link-based distribution. The original MIT wrapper, hand-written companion guidance and retrieval utility are included. The utility was not run. Bundled-page claims were corrected. Copied Apple prose and summary text were removed, and local HIG references were replaced with official links.
 - Apple Motion’s direct Apple quotation was replaced with its original talk link.
+- The SKILL.md files of Brainstorming, Frontend Design, Impeccable, Unslop and Apple Motion are the originals, without the formatting that the library export had added. Unslop's description is in quotes, because installers reject the unquoted colon in it.
+- The main skill was adjusted for general use: the design rules are marked as defaults, the note about one person's phone became a Safari check, and links work after an install.
+- Apple Look's code audit states each Apple rule in its own words with a link to the page, and its Liquid Glass table replaces the excluded curated checklist.
 - Preserved the rest of the supplied folder structures and files, including scripts, guides, nested skills and assets.
-- Kept the root README short for Claude. Removed all example screenshots after the requested privacy review, retaining text links to the public sites.
 
-- `skills/brainstorming/SKILL.md` — Removed private Notion transport identifier.
-- `skills/frontend-design/SKILL.md` — Removed private Notion transport identifier.
-- `skills/impeccable/SKILL.md` — Removed private Notion transport identifier.
-- `skills/apple-motion/SKILL.md` — Removed private Notion transport identifier.
-- `skills/unslop-design/SKILL.md` — Removed private Notion transport identifier.
 - `skills/apple-look/SKILL.md` — Converted omitted local HIG-page references to official Apple URLs.
 - `skills/apple-look/references/code-audit.md` — Converted omitted local HIG-page references to official Apple URLs.
 - `skills/apple-look/SKILL.md` — Updated bundled-HIG claims, loading instructions, search and citations for a link-only distribution.
@@ -74,17 +55,6 @@ Impeccable’s launchers refer to platform-specific engine binaries obtained fro
 - `skills/apple-motion/guides/apple-motion/GUIDE.md` — Removed direct Apple quotation; retained official talk link.
 - `skills/impeccable/third-party/ehmo-LICENSE` — Added original MIT notice required by official Impeccable NOTICE.md for platform-design-skills-derived iOS and Android references.
 - `skills/impeccable/scripts/modern-screenshot-LICENSE` — Added verified MIT notice for byte-identical vendored modern-screenshot4.7.0 by wxm, and documented it in NOTICE.md.
-- `skills/ux-audit/SKILL.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/ux-audit/references/app-types.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/ux-audit/references/classifieds.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/ux-audit/references/marketplace.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/ux-audit/references/black-ux.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/ux-audit/references/app-mechanics.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/ux-audit/references/benchmark-apps.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/ux-audit/references/reward.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/ux-audit/agents/experience-director.md` — Marked missing research corpus unavailable and replaced operational missing-file references with a local research-availability document.
-- `skills/impeccable/SKILL.md` — Converted malformed file-name HTTP links from the library export into contextual inline filenames.
-- `skills/unslop-design/SKILL.md` — Converted malformed file-name HTTP links from the library export into contextual inline filenames.
 
 ## Excluded Apple material
 
@@ -220,37 +190,61 @@ Apple Look’s 123 copied HIG pages and one curated derivative are not included.
 
 ## Examples
 
-The [examples](examples/README.md) now contain public website links and design observations only. All three archived screenshots were removed: two RouteTrip images show routes and the portfolio image shows a city/location label. The composite slide-up screenshot was also excluded because it contains activity imagery. No images remain in `examples/`.
+The pictures in [examples](examples/README.md) show George Karios's own projects. Each one was checked before it was added. The activities and tracks are sample data; none shows a recorded activity, a home area, an email address or another person. Map data in them is © OpenStreetMap contributors, under the ODbL.
 
 ## Full file inventory
 
-Paths are relative to the repository. SHA-256 values identify the prepared outgoing content. INVENTORY.md itself is listed without a self-referential digest.
+Paths are relative to the repository. `node scripts/inventory.mjs` rewrites this table. INVENTORY.md itself is listed without a self-referential digest.
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
-| `FILE-REFERENCES.json` | 219511 | `7390f0c1834e737031d242af53184890dbc9ca0bdbedbdf73f2b3adeeaf4b808` |
-| `LICENSE` | 1272 | `59c85119fc882a8b41e804e590883a13011e6427ca4d5f253546eb4ce47af820` |
-| `README.md` | 283 | `b3cbaf2f02a26ee7193a141513b64b16990429e7d5d55cb1cbe6ac4c03fda8ab` |
+| `AGENTS.md` | 2090 | `9e1c2fdacc4e3b84361760816cc13b7177c355f56b4c2b83b66bba1198ee9907` |
+| `FILE-REFERENCES.json` | 217902 | `0c6514fbd9c94e63da9ed5cd846f2e5946ef3ac124ede72aca3b57c4f779827e` |
+| `INVENTORY.md` | self | self |
+| `LICENSE` | 1070 | `0fb89709ed6b13406e01a79ce241480acefe6a37320a5d8245d54755ac090fb7` |
+| `README.md` | 7177 | `dcb4e1237aa9fc0118f9f1aacd04408026696f3e16730e6f4aed7542d0d1ba2b` |
 | `docs/design-patterns/README.md` | 5708 | `83bb70eec13e643db9ff234f09aad575f9cdffe1cdf17c631bc30a4c933fb95a` |
 | `docs/design-patterns/phone-cards.css` | 2122 | `4bcefda2464ccdc4127a8c3d02007eaa75191d9261081bc0363fd31c8d093a8c` |
 | `docs/design-patterns/phone-cards.html` | 631 | `a21f1c1f887bf4ce626d38e9c05ffcda2f058a0f574b582c72a5c0d7bf324201` |
 | `docs/design-patterns/phone-cards.mjs` | 1074 | `f7fda9bca29b3ac501c3eae41d674c3bde54aa81e331766746241ca73fd3a27c` |
 | `docs/design-patterns/phone-cards.test.mjs` | 2720 | `e74c4f45e664fbfcdfc7d0d214e6de1983e14b05bccf3f49f890250c678f993e` |
-| `examples/README.md` | 662 | `9bc55458c2d9c3172f76eb41256ef8a263dacb833439589943a22a126a5ca9c6` |
-| `skills/apple-look/DISTRIBUTION-CHANGES.md` | 484 | `ced478ce807f38e9d3cc98053e921ce45a5ef42b16713ba898947a3a667abac1` |
+| `docs/workflow.md` | 4393 | `7358089125a76447f0d78676642d2fce6fe31bcd6fd9d23e9cdf01727d22a9ef` |
+| `examples/README.md` | 6877 | `c9548d54a31bb9c12b4f5998292082246c9fc52b5e6a93b4e985c9d5e690b956` |
+| `examples/images/gpx-before-after.webp` | 167770 | `f10f0f2b3a0193d80b72bf23c03b72cb6bc7d40aba7066d7c61d2b471583c4dc` |
+| `examples/images/gpx-three-options.webp` | 98816 | `163751812ead9a48fca16e218fcdd6d3f5d11df269861f0b60182cbaff62f53f` |
+| `examples/images/landing-day.webp` | 189746 | `e3c4add117711932ae6ccc74c0f74a1f9b74c08d70e3ac6efd6840d7411f7537` |
+| `examples/images/landing-not-picked.webp` | 123886 | `d1c5ece5fd20869ad50179e482c01b8b44addad7ea8acc26befdee43636c8a99` |
+| `examples/images/landing-opening.webp` | 135590 | `3af288bad763976566f0c7ee02c8a23d81ab527fc2036983bc857b1296ff8cda` |
+| `examples/images/landing-phone.webp` | 140922 | `6fefa66c803b87979abbe68f66885296cd8319151beb39cbe06622b058d840bf` |
+| `examples/images/landing-phones.webp` | 107184 | `b1b2ef142320601235bbf1f8ab6b92c84f2da3c968e953e29a0fb34da0b8a3f4` |
+| `examples/images/landing-tiles.webp` | 39806 | `73dbcf9555e1934737f1ee4dab3220bd1b64b419e47caed832ea8821c1438325` |
+| `examples/images/login-built-desktop.webp` | 130118 | `9a95228df6a0f598bfbcabacd9daebfbc8e5fbdc20e1de6d752f54408107d8bb` |
+| `examples/images/login-built-phone.webp` | 110356 | `5babcecfd4f8f14d58229804b2a971f561bf9fb49e77502eb7dac470f0d9fcb1` |
+| `examples/images/login-printed-map.webp` | 172452 | `0fd7a50932968b3130849ee9404be75c1ac6a188eaf84b13f14a3b2bf7402e0d` |
+| `examples/images/login-route-border.webp` | 169764 | `03cbd28cfde77d09d317b6cd453c352ae8659dd631bfa78bddd22c5e9669ceba` |
+| `examples/images/login-side-by-side.webp` | 149562 | `98da277937d8b99c3234775d68854e794bcc4ad24587b09c574c34656c3bc608` |
+| `examples/images/site-projects-card.webp` | 78122 | `fbf11d2db7621970f6034967b211b01291b536e6f68f8f8219a97d395b7c16b1` |
+| `examples/images/site-who-i-am.webp` | 88026 | `dfeb9b6987648d6c7d35dc6f2dce71eccb13f46cda34768ef5de1fcc6d2f18d9` |
+| `examples/images/sports-built-phone.webp` | 78084 | `a69ed6d32d310d518774fe6e9971983e45bb7e4ac38c3f71cc23021620521222` |
+| `examples/images/sports-built-trends.webp` | 104342 | `7e39f827e72dbb5ac959f8626d6826db1ae21fd68b83007249a5b70d0c7f9887` |
+| `examples/images/sports-built-workouts.webp` | 97330 | `9c4313f5d8e9f843fa26ac1db96cd90106d9ab8d80fdd44bc02a4bddfcba88da` |
+| `examples/images/sports-one-page.webp` | 79064 | `77a863406c71e9440b0b422e1279762d7d3e66790846eb03f46cfbe67ca64549` |
+| `examples/images/sports-three-tabs.webp` | 69718 | `2fdfce733572069688b7dc5444ccb87f9d6ee43fe59df364fc82f33f5a6a9490` |
+| `scripts/inventory.mjs` | 1545 | `c5d12557528f3a9eaf2957061fbf87b5b500c99a94165f9e565d82ceee25558b` |
+| `skills/apple-look/DISTRIBUTION-CHANGES.md` | 638 | `5e395e665f2c571b200b559dfe917b9594acae7cd070fe846b92712200a29208` |
 | `skills/apple-look/LICENSE` | 1066 | `6c57f1c4a59df247a04182c9d95a45d8e040cf6995b44f1eb51d92a02ca47365` |
-| `skills/apple-look/README.md` | 7438 | `da05eb923019c3b277ab314237846dfb87649a16a6d7c2a07f94fd4ddd266a28` |
-| `skills/apple-look/SKILL.md` | 46761 | `3935bd0bcf3569a08ad87c784d2a2ca4f76c8ac9fab7518803da52d28cfde9f6` |
-| `skills/apple-look/references/code-audit.md` | 13821 | `b1f9fe79a0f1d3b9790459576403ed98685362eca7e3a80bdcf976a68b41581d` |
+| `skills/apple-look/README.md` | 7644 | `e2e14f89688f818fcc1c3c663f259dc45e80d4934b4b503565bc7bc818e7885c` |
+| `skills/apple-look/SKILL.md` | 46775 | `961d589aa6871bb9bd455f0793b32e9e4e25e57a956259b2a27ca602e6b2e955` |
+| `skills/apple-look/references/code-audit.md` | 14001 | `df949a4a0b187d167dda11393724acda41f25e0815a9110bd69e5ab04029ca02` |
 | `skills/apple-look/references/cross-platform.md` | 3079 | `65b47876fd3320726efc80c75b3e07dc1ee2c7291573f0b047cdd3b1eebc17ed` |
 | `skills/apple-look/references/hig-lookup.md` | 11665 | `72ef73c2cfdf86f0c41dd0350aecd9208c7799d37acb647b753450f1941761a3` |
 | `skills/apple-look/scripts/pull-hig.mjs` | 34149 | `45dc5000c63d8b427d96f3df7bf21a34e3d1f29f2fcd25d20ea1e30658fbb1e8` |
 | `skills/apple-motion/LICENSE` | 1070 | `4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b` |
-| `skills/apple-motion/SKILL.md` | 2873 | `c302a080a2225cfed8aa6b7ce34d45e4477e21bf73101b0b12e66e3009bddc62` |
-| `skills/apple-motion/guides/animate/GUIDE.md` | 11349 | `2a1c28eb977959f7d0bfd53ad237c4b5e3a7de57bcf7288a68ff8989bdf5fd3c` |
-| `skills/apple-motion/guides/animate/RECIPES.md` | 7957 | `21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2` |
+| `skills/apple-motion/SKILL.md` | 2861 | `3ef41d6ffb876049c3ae1e363d7a1522c496e0c1ce113a9eb74ec9c928134276` |
 | `skills/apple-motion/guides/animate-expo/GUIDE.md` | 17324 | `991f0e8fdb36f7ea7af718d76a03d30419a4eb3c49ad19c176deb2244f7dd29d` |
 | `skills/apple-motion/guides/animate-expo/RECIPES.md` | 16808 | `1193cb71334da2e2341778dd92bec9ac79d989cb07fd55d661f324ed5871e718` |
+| `skills/apple-motion/guides/animate/GUIDE.md` | 11349 | `2a1c28eb977959f7d0bfd53ad237c4b5e3a7de57bcf7288a68ff8989bdf5fd3c` |
+| `skills/apple-motion/guides/animate/RECIPES.md` | 7957 | `21ff63d84391db8d96ecdf9170095f55a42c836ccc36fd3269c4772bab031ba2` |
 | `skills/apple-motion/guides/animation-performance/GUIDE.md` | 13106 | `cb24043e20adf6e228df79726f96be9144ea60e02fe3283fdadc3a50677c7dcf` |
 | `skills/apple-motion/guides/animation-vocabulary/GUIDE.md` | 12945 | `a513922c51e6923e9996bc5418af79c494de6d96d89b705e9bd8ccfdd7e1d8df` |
 | `skills/apple-motion/guides/apple-motion/GUIDE.md` | 22526 | `47f20032e94f0cb80dc9686ba893180486f01aecbff0ed69abfc2eac6b833de1` |
@@ -261,7 +255,7 @@ Paths are relative to the repository. SHA-256 values identify the prepared outgo
 | `skills/apple-motion/guides/review-animations/GUIDE.md` | 8170 | `48d841fca0a778dbf8a0f7184afc16cc3c6e04e30e73dfbf7696d6dd4059617e` |
 | `skills/apple-motion/guides/review-animations/STANDARDS.md` | 9801 | `e7d3605034acda54ca13e43aec9e64d65b53de20f75b11b8d694e373012fbe07` |
 | `skills/brainstorming/LICENSE` | 1070 | `a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400` |
-| `skills/brainstorming/SKILL.md` | 18516 | `77f46f0b58c0ae091d428b82921aeb6b4b9e66628fae5467bfaff3069ea8e748` |
+| `skills/brainstorming/SKILL.md` | 17707 | `76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3` |
 | `skills/brainstorming/builder-check-prompt.md` | 881 | `36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e` |
 | `skills/brainstorming/scripts/frame-template.html` | 8379 | `82b828d8cb1551238550355eff264e065482272961457e226598b25f9fb9cf0a` |
 | `skills/brainstorming/scripts/helper.js` | 7020 | `e295414bfd3e8c96fa8b805bdff987d07df32499506bc371b91b67b89b89d7c3` |
@@ -269,12 +263,12 @@ Paths are relative to the repository. SHA-256 values identify the prepared outgo
 | `skills/brainstorming/scripts/start-server.sh` | 8124 | `e017fb924d456497e1ebc903dd59e8f06dfaef922b436e5bd02f9c128b7a5048` |
 | `skills/brainstorming/scripts/stop-server.sh` | 3263 | `0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf` |
 | `skills/brainstorming/visual-companion.md` | 14188 | `508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9` |
-| `skills/design-workflow-karios-skill/SKILL.md` | 7413 | `b8eed13ef6e41266b588a3183b2c6dc44ca107404b37f03dfe9e9ae8e5e73e56` |
+| `skills/design-workflow-karios-skill/SKILL.md` | 7772 | `979f67434f9470aea38713361d279deb6ab1295ae81fde49c4ba6a68327cdf4c` |
 | `skills/frontend-design/LICENSE.txt` | 10174 | `0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594` |
-| `skills/frontend-design/SKILL.md` | 9364 | `e4a843d719f0f76609251825738d9aefb10110ae5caa686476058a8153a8b001` |
+| `skills/frontend-design/SKILL.md` | 9390 | `d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3` |
 | `skills/impeccable/LICENSE` | 10766 | `02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812` |
 | `skills/impeccable/NOTICE.md` | 2291 | `8dc3670f1a276d71ee8b519170ce504b43ff2b51522b46dd02f7d326ef3f2a81` |
-| `skills/impeccable/SKILL.md` | 12448 | `72bf3663aeb7c4e4c92e53b1ab91a8f85913e28b642a15c184e0d4a35737db18` |
+| `skills/impeccable/SKILL.md` | 12679 | `0fd732f6f72709c34989b6b1f2b0e462755aeae51877cb0c2b8d24b2682020ab` |
 | `skills/impeccable/reference/adapt.md` | 11375 | `ea9dfb9576f5f6566d488e3f2b9b3770e974e2b4b05d6e69724898f1e16845dd` |
 | `skills/impeccable/reference/adapt.native.md` | 3910 | `acbeecbcbf6558d438ed4aec6b85027d72587bf181b8ae12d4dfbe8dce62e9a5` |
 | `skills/impeccable/reference/android.md` | 4203 | `43780abcf10ac12a569d98001ae38af2b337727a0f7ce66268246ac1d54b5d34` |
@@ -353,7 +347,7 @@ Paths are relative to the repository. SHA-256 values identify the prepared outgo
 | `skills/unslop-design/CONTRIBUTING.md` | 2776 | `c48d833d995031d6eb58787dcbffe1c67fff78ee47b32a05419dabb5c24ffb4d` |
 | `skills/unslop-design/LICENSE` | 1068 | `e8dc36cc875027f03d696207f56f70db5a19d1c7fd329d420e498dbe21bb1b16` |
 | `skills/unslop-design/README.md` | 13792 | `685cfdfc353517137c7512575b358f0c385c99307e05bdfd6bd08de6f8b15eba` |
-| `skills/unslop-design/SKILL.md` | 18539 | `47f67aefe08bbb860f0678785710e1932384c0a71a4ff101f939d848be56adf4` |
+| `skills/unslop-design/SKILL.md` | 18116 | `6de17aee42fcc11d8f40c42a5b0954ee4d5af56f45d91a7219804703587cddfe` |
 | `skills/unslop-design/action.yml` | 6025 | `85dbb1d0039d81bd923c28da9acdc66676669844ab94abb8df079d190d33d187` |
 | `skills/unslop-design/agents/openai.yaml` | 360 | `8b7e77f1aab27ebb9a396f82c475e57b40d36b069158b4a90bb15ac8c9f27344` |
 | `skills/unslop-design/assets/hero.png` | 912783 | `d550e10ca7e8a268afe1443be83e339f31431f0d25728098491fbdae0544f596` |
@@ -555,12 +549,11 @@ Paths are relative to the repository. SHA-256 values identify the prepared outgo
 | `skills/unslop-design/tests/hook-files/margin.css` | 23 | `7f4562d9ce9fd019fa13144a2aeed53a444d1138e6a26a792146797e0d4e9610` |
 | `skills/unslop-design/web.md` | 7164 | `86932e9e91883d097f0b8f8e5a5b8b40709ae457d248557b13a46e5d8d253a97` |
 | `skills/ux-audit/LICENSE` | 1067 | `a0ee3e66f2131cfcd2b20a7f657dcf5dad4e410041d240c122f869da1555e3ad` |
-| `skills/ux-audit/SKILL.md` | 24701 | `16d050f0579f11cc9106766378e448ecbb49b6adfb0c8b75691555244108c186` |
-| `skills/ux-audit/UNAVAILABLE-RESEARCH.md` | 1181 | `448d05fb415615b82eb2d0558457acf25202144b7d7c840e7fb69ab87b917be8` |
+| `skills/ux-audit/SKILL.md` | 24571 | `71c3d208f3c49d53b4954037a0a24691945dc753fb12213d7d9d6285a0a3e34d` |
 | `skills/ux-audit/agents/_contract-native.md` | 6526 | `3967b0ea6663475eb7b80405c983f49a29a2f9a9bbd94c559ffd5422c5e15922` |
 | `skills/ux-audit/agents/_contract.md` | 11958 | `98f9bcd805c66cec8f0d9c6e82993966d5caf769b317abce8b73aba670c57b13` |
 | `skills/ux-audit/agents/access-perf.md` | 4589 | `8240f1eb9f8289d286033a917b562aa1769be805e7ff28cece8e7c260730a31b` |
-| `skills/ux-audit/agents/experience-director.md` | 13706 | `6825b25fcf7e198a8fe3d0907fd4387c83bbdc7abc3dc623113aff3dbbb15a85` |
+| `skills/ux-audit/agents/experience-director.md` | 13460 | `dfe50bbb43063d5d892705bb92c0670437f2e2bce1f4af102d6a0294bc401206` |
 | `skills/ux-audit/agents/first-timer.md` | 2490 | `c174e80dcc69ef421f79c78c76a7d97409275d3b905273132c543eeceb4ddd8d` |
 | `skills/ux-audit/agents/flow-breaker.md` | 2050 | `cdfd83d204c0761ea84f490f7b07847ff8eccb326e5735974da219a3d690f8f2` |
 | `skills/ux-audit/agents/interaction-detail.md` | 6352 | `e094fb5e8ec6b71509dd2c25a7a92beb7dc0e7fbfe13cb61f45dccd3b68f10ce` |
@@ -569,23 +562,45 @@ Paths are relative to the repository. SHA-256 values identify the prepared outgo
 | `skills/ux-audit/agents/verifier.md` | 3204 | `1da05b6bd91a13dedcded686827c5708fc090f9a4e8c2c751f29fefe2aba84c8` |
 | `skills/ux-audit/agents/visual-craft.md` | 2736 | `1fd3a2e5a028990fc91c99273ce23eb46586cbea4b8220030883b8f5c368517a` |
 | `skills/ux-audit/references/accessibility-performance.md` | 4578 | `5bf6d16bef6d10b95c9941d4819d9833dfa0486ded16ccae18d2e32fdccde561` |
-| `skills/ux-audit/references/app-mechanics.md` | 34649 | `730bad2ddc77bc28820d4b3d1490660b5f3abb93c7ffe506d6844e064186e697` |
-| `skills/ux-audit/references/app-types.md` | 10459 | `9a69aefa1577037a51636e7780cb93d1b7566eed90cde81f143c5ce2d02be97d` |
-| `skills/ux-audit/references/benchmark-apps.md` | 24695 | `57d3fa5b2ea12eb21b982d0b9f9e3d01d77a4d27f5f2c1f48a6cd5f6fc936e3b` |
-| `skills/ux-audit/references/black-ux.md` | 9397 | `cf632a41aa04e0e999008eddd5d6976d44819bdce8d09af44f69bb2e8da3c7d7` |
-| `skills/ux-audit/references/classifieds.md` | 15784 | `43d9cb6f8de642bebba3b60cd5e1c18401fc864b9f0082893711a7496be237c3` |
+| `skills/ux-audit/references/app-mechanics.md` | 34399 | `893cc61e08994b32de074ff66bdd152b1a1b0ef4bca1bb7e59dc9f257e4d8ce8` |
+| `skills/ux-audit/references/app-types.md` | 10209 | `3f0ea65a73bb38ceb72f55b6067994c883c02d98307597f753342c473d18e931` |
+| `skills/ux-audit/references/benchmark-apps.md` | 24445 | `80cf93a58fb4d5caf08dacbcca3fb5a3840515eda9da9b9e566c7e17ef0a15cc` |
+| `skills/ux-audit/references/black-ux.md` | 9074 | `1681d8e99613a70ae4042d4a6165e7fb5bed2e7371670dd6a8df1723a6bbf3e0` |
+| `skills/ux-audit/references/classifieds.md` | 15489 | `0491ef29c8b25373360edbe1e723d29acd46a8812c3ac267e3b62b145af50a59` |
 | `skills/ux-audit/references/content-and-forms.md` | 6369 | `75a615bc49b43cedaed6f1491aea14c10ad805a1f9b11e1a040f3b682df01dd9` |
 | `skills/ux-audit/references/design-mode.md` | 5509 | `c75c7ff623ba53ac7e58a8c6bb62b743b13e6b03ed87d012130ad22bbd298f60` |
 | `skills/ux-audit/references/emotional.md` | 13924 | `2f0c8146ed70524545e1a6e47439b72f49f6152239245c54e107f67fab1e2044` |
 | `skills/ux-audit/references/engagement-retention.md` | 12562 | `dfd628803ecedb8db75fca0c462dcda0792fc95da692818b3201c28dd1d517de` |
 | `skills/ux-audit/references/landing-pages.md` | 6101 | `0503e8cf5f12939f683b7d4ec31d465b4a574b53366036f5295487cac4f92227` |
-| `skills/ux-audit/references/marketplace.md` | 14811 | `6a902978274c16bc5d2e9e1ba277ba03ef0771a037d9dc2488cbe264bc2e1f76` |
+| `skills/ux-audit/references/marketplace.md` | 14543 | `36e4130a5bce08ea1bb65180dda64351e19d3bf104ca0e206d994b3037dfdbad` |
 | `skills/ux-audit/references/micro-interactions.md` | 15216 | `1a805b9ba9c3992b7fdaecbb853b46dd7be7536a4930e5f10b3c91c090f7e97c` |
 | `skills/ux-audit/references/mockup-craft.md` | 11981 | `449c97eb605f06ebae8da4cc18b5689a566c2116f8e33b1391e5c1e2ca101010` |
 | `skills/ux-audit/references/motion.md` | 14360 | `a81e4c109027254a6ce6f2a4f365db1ae1daa3708735f3493cd4701db9dc9f46` |
-| `skills/ux-audit/references/reward.md` | 21274 | `d9e4088f78f1d0ecc10d43b726e8b9587524890266b63240a13e3b3ae2e6efe4` |
+| `skills/ux-audit/references/reward.md` | 20933 | `b7734c35e1749c4683cf9ed1276490c81bbbcfc839e724916069674afcd751a6` |
 | `skills/ux-audit/references/usability.md` | 11583 | `44bacc64e5f98e45b41bfaf945d87489e52695b68bbe5b37fd4f9106e08f97d4` |
 | `skills/ux-audit/references/visual-design.md` | 12539 | `8eda261e68bc688d9950d91a25b6aac07da5af3b27f15c48403efef951a15241` |
+| `skills/ux-audit/research/dopamine/apps-in-practice.md` | 38291 | `ee69164a8cf5d726184df7974975b5bee62ec19427223019032a35566f460aab` |
+| `skills/ux-audit/research/dopamine/casino-psychology.md` | 38853 | `a91ed73f776457b6a6f8db6e0cdc1ef6c2c3a750661ecca54348705d2a954ece` |
+| `skills/ux-audit/research/dopamine/ethics-regulation.md` | 44590 | `118d35e70e41c4f5527e916a68216a8fe1337a615dd89255dec0ff2bca7860d7` |
+| `skills/ux-audit/research/dopamine/neuroscience.md` | 41843 | `3920fcc84c37d5f742146c5c38fa1afbe4e18be60ac935c855d4e48053c72bb8` |
+| `skills/ux-audit/research/dopamine/sensory-feedback.md` | 37537 | `9d93eb7208dc65461cc03a3eb25200fa8dd5872fd74c7cf72e28525229da44a0` |
+| `skills/ux-audit/research/teardowns/classifieds-buyers.md` | 62325 | `7c769cd50711873003fd9f848831919588fe39e6f7ec95a5311705c81fadc10f` |
+| `skills/ux-audit/research/teardowns/classifieds-sellers.md` | 54640 | `7e7d0caa6c70ea4084e1ebf6bd9cad99ba9271a014ec4ad327d68843330ad02a` |
+| `skills/ux-audit/research/teardowns/classifieds-trust.md` | 57497 | `2151823cbdd4324d6287bdcd6e176105d96bf7a53d40e8a4f2677c4275c7d0ac` |
+| `skills/ux-audit/research/teardowns/fintech.md` | 38615 | `a8d8ea8e84a802b99919a2295567e8ba7ff13b3e678b3eabf00a22aba01ec8ad` |
+| `skills/ux-audit/research/teardowns/food-ordering.md` | 54351 | `beed1f1dcae2d5a659c92b45f6fad5f74e25cd093df194e33627f74bacfd0e91` |
+| `skills/ux-audit/research/teardowns/games-reward.md` | 41748 | `686d0de713a6182015f2550cf38d1388f631d054c60c07f44b1e37160230b2e6` |
+| `skills/ux-audit/research/teardowns/habit-wellness.md` | 48171 | `51e8e920ebad78bd4e591e316b6dbbad8be004920ea1c38a89a7a5dd5225b9eb` |
+| `skills/ux-audit/research/teardowns/platform-craft.md` | 39466 | `e79642c0d9b427840507bd59cc57bf87e2addad4660a5f3d8bc7bf8089ae8358` |
+| `skills/ux-audit/research/teardowns/service-marketplace-clients.md` | 59134 | `94c7968fbc7c157559c5ae87cf7e7b01774de3b11e5eff3e272b07f9f7ade46c` |
+| `skills/ux-audit/research/teardowns/service-marketplace-providers.md` | 56252 | `d9b7b5d215b1ee1f75377f0301f085bd1603bdf63737580acf60cfe9c44af840` |
+| `skills/ux-audit/research/teardowns/service-marketplace-trust.md` | 52472 | `72a4362cf6b2b84f17d0e7dc468d607f7cc1450aaa3e0ce24196fb434a97c35d` |
+| `skills/ux-audit/research/teardowns/social-feed.md` | 34856 | `6f2a3deff7ca04cf9bc53ee0df5cf6c5c00b196e69534661d13aedf6e4e426ed` |
+| `skills/ux-audit/research/tim-gabe-ux-research.md` | 8140 | `e61f395b1a293432ed12450b451cf81b77e55210f7521abdf31c5950e014538d` |
+| `skills/ux-audit/research/top-ux-books.md` | 24875 | `e3191502b0498c27c110248538cd399f43d192c8970aa87ea93615c10b7197e0` |
+| `skills/ux-audit/research/top-ux-papers.md` | 18424 | `6893f5a3ec8e89014c264d1c447b30e080c2dfc2434ad8602ab844d9fc8479f6` |
+| `skills/ux-audit/research/uxpeak-research.md` | 25360 | `4b7e092252c7394477e2fca120c1cc37c6bb7bf8bd5489de97230767664f826e` |
+| `skills/ux-audit/research/uxpeak-videos.txt` | 1822 | `55d36efec8ee00afbbc0d5b88345e66c3be4bb0a44ba379f008be08cc7279577` |
 | `skills/ux-audit/scripts/capture-motion.mjs` | 14322 | `e342a30e114efd8701e6efb6a134aaaf74d5560550e9f034b212ad2e26e87669` |
 | `skills/ux-audit/scripts/capture-video-motion.mjs` | 9668 | `8ed94205687408e0da6f979e9089520658955432e88c1cf8483d2e27bcc4c961` |
 | `skills/ux-audit/scripts/extract-design.js` | 17422 | `b7d5b16586867b581ce3f04471956209a2c7df97772d1f44cb4eba87b1097641` |
@@ -597,4 +612,3 @@ Paths are relative to the repository. SHA-256 values identify the prepared outgo
 | `skills/ux-audit/scripts/render-mockup.mjs` | 11610 | `263ab32a7e555e59cb3c41486f4f6d906f09c600a75c637666899922c73f3a18` |
 | `skills/ux-audit/scripts/sample-motion.mjs` | 12864 | `e23a5010ac53f5d1010602b4a48c55a633bbdc4e16c17a8294775863843883de` |
 | `skills/ux-audit/scripts/selftest.html` | 4854 | `78270a87383002f25e3f531fb1841cfe831c77baee28cd5e956f61b82d4c56ed` |
-| `INVENTORY.md` | — | self |

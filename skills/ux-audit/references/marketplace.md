@@ -1,11 +1,9 @@
-> Source-research note: the original research corpus is unavailable. See [research availability](../UNAVAILABLE-RESEARCH.md); use independently checked sources for evidence claims.
-
 # Service marketplaces: auditing both sides
 
 For products where clients find and hire providers (trades, home services, freelancers, beauty,
 tutoring, care): TaskRabbit, Thumbtack, Airtasker, Bark, Angi, Checkatrade, MyBuilder, Fiverr,
 Upwork, Malt, Airbnb Services, Uber as the on-demand benchmark. Evidence and sources:
-**unavailable source research** (see [research availability](../UNAVAILABLE-RESEARCH.md)), **the providers research — unavailable**, **the trust research — unavailable**. Tags as in
+`research/teardowns/service-marketplace-clients.md`, `…-providers.md`, `…-trust.md`. Tags as in
 `reward.md` (+ [LAW] statute, [ENF] enforcement). Phase 0 of `SKILL.md` sets up both sides.
 
 ## 1. What decides a service marketplace (the facts every rule rests on)

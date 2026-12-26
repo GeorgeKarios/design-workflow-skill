@@ -331,7 +331,7 @@ Citation format:
 - **Dark mode.** [Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode), [Color](https://developer.apple.com/design/human-interface-guidelines/color), [Materials](https://developer.apple.com/design/human-interface-guidelines/materials). Semantic colors, softened whites,
   both appearances tested, icons and images checked, no app-level appearance toggle.
 - **Liquid Glass.** [Liquid Glass](https://developer.apple.com/design/human-interface-guidelines/materials), [Materials](https://developer.apple.com/design/human-interface-guidelines/materials), [Color](https://developer.apple.com/design/human-interface-guidelines/color), then the component pages in
-  play. Use the checklist in the curated guide, and `references/code-audit.md` when you have the
+  play. Use the Liquid Glass table in `references/code-audit.md` as the checklist, above all when you have the
   code. Trigger on "Liquid Glass", "glassmorphism", "frosted", "blur", or any translucent bar.
 - **Apple Pay.** [Apple Pay](https://developer.apple.com/design/human-interface-guidelines/apple-pay), [Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons), and `references/code-audit.md`. Any Apple Pay
   button not drawn by Apple's API, any mark not Apple's unaltered artwork, the Apple logo standing
