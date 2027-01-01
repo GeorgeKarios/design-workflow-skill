@@ -112,4 +112,4 @@ The word and the card follow the finger, a spring carries them on, and you can c
 
 One detail shows why the rounds matter. The grading step kept a large "1.63×" figure on a project card. On a phone George found it out of place, so it became a plain line there and stayed large on desktop.
 
-The phones' slide-up is saved with its values and code in [the pattern file](../docs/design-patterns/README.md).
+The phones' slide-up is saved with its values and code in [the pattern file](../skills/design-workflow-karios-skill/slide-up/README.md).

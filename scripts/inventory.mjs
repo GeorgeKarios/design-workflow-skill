@@ -18,8 +18,9 @@ const old = readFileSync("INVENTORY.md", "utf8");
 const head = "| File | Bytes | SHA-256 |\n| --- | ---: | --- |\n";
 const at = old.indexOf(head);
 if (at < 0) throw new Error("INVENTORY.md has no file table");
-const next = old.slice(0, at).replace(/^(\| \[([\w-]+)\]\(skills\/[^)]+\) \| )\d+/gm,
-  (_, start, skill) => start + files.filter((f) => f.startsWith(`skills/${skill}/`)).length) + head + rows.join("\n") + "\n";
+// Counts: a skill's own folder. The main skill's count leaves out the skills inside it.
+const next = old.slice(0, at).replace(/^(\| \[[\w-]+\]\((skills\/[^)]+\/)SKILL\.md\) \| )\d+/gm,
+  (_, start, dir) => start + files.filter((f) => f.startsWith(dir) && !f.startsWith(`${dir}skills/`)).length) + head + rows.join("\n") + "\n";
 
 if (process.argv.includes("--check")) {
   if (next !== old) { console.error("INVENTORY.md is out of date. Run: node scripts/inventory.mjs"); process.exit(1); }

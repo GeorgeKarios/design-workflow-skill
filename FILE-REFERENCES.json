@@ -554,7 +554,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../brainstorming/SKILL.md",
+    "path": "skills/brainstorming/SKILL.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
@@ -562,7 +562,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../frontend-design/SKILL.md",
+    "path": "skills/frontend-design/SKILL.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
@@ -570,7 +570,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../impeccable/SKILL.md",
+    "path": "skills/impeccable/SKILL.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
@@ -578,7 +578,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../unslop-design/SKILL.md",
+    "path": "skills/unslop-design/SKILL.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
@@ -586,7 +586,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../apple-look/SKILL.md",
+    "path": "skills/apple-look/SKILL.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
@@ -594,7 +594,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../apple-motion/SKILL.md",
+    "path": "skills/apple-motion/SKILL.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
@@ -602,7 +602,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../ux-audit/SKILL.md",
+    "path": "skills/ux-audit/SKILL.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
@@ -610,7 +610,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../../INVENTORY.md",
+    "path": "CREDITS.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"
@@ -618,7 +618,7 @@
   {
     "skill": "design-workflow-karios-skill",
     "file": "SKILL.md",
-    "path": "../../docs/design-patterns/README.md",
+    "path": "slide-up/README.md",
     "kind": "link",
     "status": "exists",
     "resolution": "relative or skill-root file exists"

@@ -1,6 +1,6 @@
 # For agents
 
-This repository is a set of skills. Two kinds of task bring you here.
+This repository is one skill with seven others inside it. Two kinds of task bring you here.
 
 ## Using the workflow on a project
 
@@ -29,8 +29,9 @@ Apple Look links to developer.apple.com. If you can't open a page, say the rule 
 
 ## Changing this repository
 
-- `skills/<name>/` other than `design-workflow-karios-skill` belongs to its author. Keep the licence and notices, and prefer sending improvements to the original project.
+- Each folder in `skills/design-workflow-karios-skill/skills/` belongs to its author. Keep the licence and notices, and prefer sending improvements to the original project.
 - Don't add text or images copied from Apple's guidelines.
 - A screenshot must be of George's own work, with sample data only: no real activities, home area, email address or other people. Credit map data to OpenStreetMap contributors.
+- If you add or remove an included skill, update [the credits](skills/design-workflow-karios-skill/CREDITS.md) and the README table.
 - If you add, remove or edit a file, run `node scripts/inventory.mjs` to refresh [INVENTORY.md](INVENTORY.md).
-- After touching the slide-up pattern, run `node --test docs/design-patterns/phone-cards.test.mjs`.
+- After touching the slide-up pattern, run `node --test skills/design-workflow-karios-skill/slide-up/phone-cards.test.mjs`.

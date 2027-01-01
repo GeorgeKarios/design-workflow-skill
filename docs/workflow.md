@@ -26,7 +26,7 @@ On RouteTrip one coordinating agent kept a thread of work for each part of the a
 | Design note | The next agent sees why it looks like this |
 | Rejected mockups | A losing idea often lends a part. The phone login came from one |
 | Before and after pictures | They settle "was it always like that?" |
-| Pattern file | A style George loved is reused with its real values, like [the slide-up](design-patterns/README.md) |
+| Pattern file | A style George loved is reused with its real values, like [the slide-up](../skills/design-workflow-karios-skill/slide-up/README.md) |
 
 ## What we learned
 

@@ -13,19 +13,20 @@ For a tiny fix (one colour, one word), just make it. For a review or rating only
 
 ## 1. Load the design skills
 
-Use the installed version if there is one, under the name below or its folder name. Otherwise open the bundled copy. Read each skill and the reference files it sends you to when its step comes, then apply it. Don't just list it.
+All seven are inside this skill, in `skills/`. Nothing else has to be installed. If the user also has one installed separately, under the name below, use that version. Read each skill and the reference files it sends you to when its step comes, then apply it. Don't just list it.
 
-| Skill | What it is for here | Installed name | Bundled copy |
+| Skill | What it is for here | Installed name | Included copy |
 | --- | --- | --- | --- |
-| Brainstorming | Leads the process: understand, compare ideas, agree on a design | `superpowers:brainstorming` | [brainstorming](../brainstorming/SKILL.md) |
-| Frontend Design | A clear visual idea that doesn't look like a template | `frontend-design:frontend-design` | [frontend-design](../frontend-design/SKILL.md) |
-| Impeccable | Critique, making a safe design bolder, final polish | `impeccable` | [impeccable](../impeccable/SKILL.md) |
-| Unslop | Finds and removes the generic AI look | `unslop-design` | [unslop-design](../unslop-design/SKILL.md) |
-| Apple Look | Hierarchy, readability, touch sizes, accessibility | `apple-look` | [apple-look](../apple-look/SKILL.md) |
-| Apple Motion | Springs, swipes, transitions, reduced motion | `apple-motion` | [apple-motion](../apple-motion/SKILL.md) |
-| UX Audit | Is it clear, does it feel good, is there a reason to keep looking | `ux-audit` | [ux-audit](../ux-audit/SKILL.md) |
+| Brainstorming | Leads the process: understand, compare ideas, agree on a design | `superpowers:brainstorming` | [brainstorming](skills/brainstorming/SKILL.md) |
+| Frontend Design | A clear visual idea that doesn't look like a template | `frontend-design:frontend-design` | [frontend-design](skills/frontend-design/SKILL.md) |
+| Impeccable | Critique, making a safe design bolder, final polish | `impeccable` | [impeccable](skills/impeccable/SKILL.md) |
+| Unslop | Finds and removes the generic AI look | `unslop-design` | [unslop-design](skills/unslop-design/SKILL.md) |
+| Apple Look | Hierarchy, readability, touch sizes, accessibility | `apple-look` | [apple-look](skills/apple-look/SKILL.md) |
+| Apple Motion | Springs, swipes, transitions, reduced motion | `apple-motion` | [apple-motion](skills/apple-motion/SKILL.md) |
+| UX Audit | Is it clear, does it feel good, is there a reason to keep looking | `ux-audit` | [ux-audit](skills/ux-audit/SKILL.md) |
 
-- The links work when the skills are installed side by side. [The inventory](https://github.com/GeorgeKarios/design-workflow-skill/blob/main/INVENTORY.md) lists sources, licences and changes.
+- Each included skill is a complete folder. When its text gives its own install path, such as `.claude/skills/impeccable/scripts/…`, use the same path inside `skills/impeccable/` here. Its slash commands, such as `/impeccable audit`, exist only if it is installed separately; here, open the file that the command names and follow it.
+- [Credits](CREDITS.md) name the author and licence of each one.
 - Supporting references, guides, scripts and assets stay inside each skill folder. Open the files the skill tells you to read. Apple Look links to the official Apple guidelines instead of bundling their text.
 - Brainstorming ends by asking for `superpowers:writing-plans`, which isn't bundled. If it isn't installed, write the plan yourself (step 5).
 - If a skill's scripts can't run, apply its rules by hand and say so.
@@ -109,4 +110,4 @@ Use it only if it suits the project.
 - **Look:** three real app screens in phone frames. The middle one is in front and larger. The side ones stand behind it, lower, at about 83% of its width. All three run off the bottom edge, over a quiet dark background.
 - **Movement:** each phone rises 150 px and fades in, once, over 0.65 s with `cubic-bezier(.16, 1, .3, 1)`. The middle one goes first, the others 90 ms later. Only `transform` and `opacity` move.
 - **When:** as the page opens, or when about 30% of the picture is on screen. Never with reduced motion.
-- **Full values and code:** [saved design pattern](https://github.com/GeorgeKarios/design-workflow-skill/blob/main/docs/design-patterns/README.md).
+- **Full values and code:** [saved design pattern](slide-up/README.md).

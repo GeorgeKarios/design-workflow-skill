@@ -77,7 +77,7 @@ The HTML is an inert template, not a screenshot demo. Populate the three image e
 Load `phone-cards.css`, use the template’s structure and call `initSlideUp` once for the resulting grid. For the RouteTrip height variant add `pj-stage-routetrip`; the default variant uses the original eFood geometry. Set `--after-loader` only if the host page actually has a loader. Pass `swapped: true` when a language change should preserve the settled state. Use an AbortSignal when the host page is removed.
 
 ```sh
-node --test docs/design-patterns/phone-cards.test.mjs
+node --test phone-cards.test.mjs
 ```
 
 This owner-authored pattern and its standalone adaptations use the repository’s MIT licence. The exact geometric and animation values are retained. The standalone wrapper, local CSS defaults, import removal and tests are adaptations for this distribution.
